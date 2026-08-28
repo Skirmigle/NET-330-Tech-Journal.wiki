@@ -5,5 +5,22 @@ This tech journal will follow my classwork in the NET-330 course at Champlain Co
 ## Entries
 
 Week 1:
+
 Week 1:
+
 Week 1:
+
+Week 1:
+
+Week 1:
+
+Week 1:
+
+Week 1:
+
+Week 1:
+
+Week 1:
+
+Week 1:
+
