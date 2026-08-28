@@ -1,1 +1,9 @@
-Welcome to the NET-330-Tech-Journal wiki!
+## introduction
+
+This tech journal will follow my classwork in the NET-330 course at Champlain College during the fall 2026 semester. This course largely revolves around the physical networking of computers and network devices.
+
+## Entries
+
+Week 1:
+Week 1:
+Week 1:
