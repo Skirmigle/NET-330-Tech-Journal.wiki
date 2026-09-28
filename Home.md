@@ -10,7 +10,7 @@ This tech journal will follow my classwork in the NET-330 course at Champlain Co
 
 [Week 3: Encapsulation](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Week-03:-Encapsulation)
 
-[Week 4: Introduction]()
+[Week 4: DNS](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Week-04:-DNS)
 
 [Week 5: Introduction]()
 
