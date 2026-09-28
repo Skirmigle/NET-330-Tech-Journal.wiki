@@ -8,19 +8,19 @@ This tech journal will follow my classwork in the NET-330 course at Champlain Co
 
 [Week 2: Subnetting](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Week-02:-Subnetting)
 
-[Week 1: Introduction]()
+[Week 3: Introduction]()
 
-[Week 1: Introduction]()
+[Week 4: Introduction]()
 
-[Week 1: Introduction]()
+[Week 5: Introduction]()
 
-[Week 1: Introduction]()
+[Week 6: Introduction]()
 
-[Week 1: Introduction]()
+[Week 7: Introduction]()
 
-[Week 1: Introduction]()
+[Week 8: Introduction]()
 
-[Week 1: Introduction]()
+[Week 9: Introduction]()
 
-[Week 1: Introduction]()
+[Week 10: Introduction]()
 
