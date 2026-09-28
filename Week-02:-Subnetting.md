@@ -5,7 +5,7 @@ The Second week was largely review of subnetting as well as beginning to work wi
 ## Assignments:
 
 - ### Lab 3-3:
-This lab takes place inside of Cisco Packet Tracer, in this lab we create a basic network with a router and make a DHCP server which works across multiple subnets using Server pools and assigning the IP address-helper command. the useful commands used during this lab can be found in "Useful Commands".
+This lab takes place inside of Cisco Packet Tracer, in this lab we create a basic network with a router and make a DHCP server which works across multiple subnets using Server pools and assigning the IP address-helper command. the useful commands used during this lab can be found in [Useful Commands](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Useful-Commands).
 
 I experienced no significant problems during this lab.
 
