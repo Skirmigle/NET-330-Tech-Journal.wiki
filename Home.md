@@ -8,7 +8,7 @@ This tech journal will follow my classwork in the NET-330 course at Champlain Co
 
 [Week 2: Subnetting](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Week-02:-Subnetting)
 
-[Week 3: Introduction]()
+[Week 3: Encapsulation](https://github.com/Skirmigle/NET-330-Tech-Journal/wiki/Week-03:-Encapsulation)
 
 [Week 4: Introduction]()
 
