@@ -13,10 +13,6 @@ This lab revolved around the use of PAT to allow several devices on a local netw
 - ### Lab 6-3:
 This lab was largely to test the concepts explored in both Lab 6-1 and 6-2, requiring us to mix both into a single network.
 
-The only issue I ran into in this lab is that I left a connection which should have been trunk access and it took me some time to realize why the traffic wasn't moving through the connection.
-
-I experienced no significant problems during this lab.
-
 ## Research References:
 
 - No references used.
